@@ -64,5 +64,18 @@
 	"effects": [ "abandonedReturnsDeevenSeekerMortalChoice"],
 	"importance": -1,
 	"lifespan": "mission"
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+	"STUB": "Used by the Merchant to switch to alternate tail options",
+	"id": "merchantHasCart2",
+	"importance": -1
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+	"STUB": "Used by the Merchant to track if they have a Drauven tail from a previous encounter",
+	"id": "merchantHasDrauvenTailForSale",
+	"importance": -1
 }
+
 ]
