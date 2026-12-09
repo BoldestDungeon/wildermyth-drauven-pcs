@@ -5339,6 +5339,16 @@
 						}
 					]
 				},
+				{
+					"class": "Test",
+					"value": "hero.themePiece_drauven_tail-company.merchantHasDrauvenTailForSale",
+					"threshold": "1",
+					"onPass": {
+						"class": "UnlockLegacyAspect",
+						"legacyAspect": "legacy_merchantHasDrauvenTailForSale",
+						"value": "1"
+					}
+				},
 				{ "class": "RemoveTheme", "target": "hero", "clearSlot": "tail" },
 				{ "class": "ApplyTheme", "target": "hero", "theme": "skunk", "piece": "tail" },
 				{
@@ -6063,6 +6073,16 @@
 							}
 						}
 					]
+				},
+				{
+					"class": "Test",
+					"value": "hero.themePiece_drauven_tail-company.merchantHasDrauvenTailForSale",
+					"threshold": "1",
+					"onPass": {
+						"class": "UnlockLegacyAspect",
+						"legacyAspect": "legacy_merchantHasDrauvenTailForSale",
+						"value": "1"
+					}
 				},
 				{ "class": "RemoveTheme", "target": "hero", "clearSlot": "tail" },
 				{ "class": "ApplyTheme", "target": "hero", "theme": "fox", "piece": "tail" },
@@ -6789,6 +6809,16 @@
 							}
 						}
 					]
+				},
+				{
+					"class": "Test",
+					"value": "hero.themePiece_drauven_tail-company.merchantHasDrauvenTailForSale",
+					"threshold": "1",
+					"onPass": {
+						"class": "UnlockLegacyAspect",
+						"legacyAspect": "legacy_merchantHasDrauvenTailForSale",
+						"value": "1"
+					}
 				},
 				{ "class": "RemoveTheme", "target": "hero", "clearSlot": "tail" },
 				{ "class": "ApplyTheme", "target": "hero", "theme": "scorpion", "piece": "tail" },
@@ -8931,6 +8961,16 @@
 						}
 					]
 				},
+				{
+					"class": "Test",
+					"value": "hero.themePiece_drauven_tail-company.merchantHasDrauvenTailForSale",
+					"threshold": "1",
+					"onPass": {
+						"class": "UnlockLegacyAspect",
+						"legacyAspect": "legacy_merchantHasDrauvenTailForSale",
+						"value": "1"
+					}
+				},
 				{ "class": "RemoveTheme", "target": "hero", "clearSlot": "tail" },
 				{ "class": "ApplyTheme", "target": "hero", "theme": "skunk", "piece": "tail" },
 				{
@@ -9655,6 +9695,16 @@
 							}
 						}
 					]
+				},
+				{
+					"class": "Test",
+					"value": "hero.themePiece_drauven_tail-company.merchantHasDrauvenTailForSale",
+					"threshold": "1",
+					"onPass": {
+						"class": "UnlockLegacyAspect",
+						"legacyAspect": "legacy_merchantHasDrauvenTailForSale",
+						"value": "1"
+					}
 				},
 				{ "class": "RemoveTheme", "target": "hero", "clearSlot": "tail" },
 				{ "class": "ApplyTheme", "target": "hero", "theme": "fox", "piece": "tail" },
@@ -10381,6 +10431,16 @@
 							}
 						}
 					]
+				},
+				{
+					"class": "Test",
+					"value": "hero.themePiece_drauven_tail-company.merchantHasDrauvenTailForSale",
+					"threshold": "1",
+					"onPass": {
+						"class": "UnlockLegacyAspect",
+						"legacyAspect": "legacy_merchantHasDrauvenTailForSale",
+						"value": "1"
+					}
 				},
 				{ "class": "RemoveTheme", "target": "hero", "clearSlot": "tail" },
 				{ "class": "ApplyTheme", "target": "hero", "theme": "scorpion", "piece": "tail" },
@@ -11233,8 +11293,24 @@
 					"class": "UpgradeGear",
 					"target": "hero",
 					"query": { "forceItemId": "augment_talismanMushroom" }
+				},
+				{
+					"class": "UnlockLegacyAspect",
+					"STUB": "Flip the aspect value from odd to even so that the Merchant won't have a Druvtail available until another Drauv trades theirs in",
+					"legacyAspect": "legacy_merchantHasDrauvenTailForSale",
+					"value": "1"
 				}
 			]
+		}
+	},
+	{
+		"class": "Test",
+		"value": "(1-company.legacy_merchantCart2)*hero.drauven",
+		"threshold": "1",
+		"onPass": {
+			"class": "UnlockLegacyAspect",
+			"legacyAspect": "legacy_merchantCart2",
+			"value": "1"
 		}
 	},
 	{
