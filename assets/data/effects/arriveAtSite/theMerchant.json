@@ -1306,7 +1306,1126 @@
 									}
 								]
 							}
+						},{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "half",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-happy",
+							"facing": "left",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.785, "y": 0.503 },
+							"size": 0.52,
+							"drawDepth": 1,
+							"head": { "rotate": -32.758, "scaleY": -1 },
+							"foot": { "rotate": 2.774 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.472, "y": 0.374 },
+							"size": 0.399,
+							"nameTag": "none"
 						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_058~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.084,
+							"padYFraction": 0.058,
+							"widthFraction": 0.79283583,
+							"shrinkToFitText": true
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "half",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-joke",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.169, "y": 0.515 },
+							"size": 0.675,
+							"drawDepth": 1,
+							"head": { "rotate": -8.284, "scaleY": 1 },
+							"foot": { "rotate": -6.558 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-interested",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.766, "y": 0.504 },
+							"size": 0.659
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_059~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.084,
+							"padYFraction": 0.058,
+							"widthFraction": 0.79283583,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -36.75862, "dY": 9.425288 }
+						},
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_059~2_hero",
+							"pointerOwner": "hero",
+							"padXFraction": 0.527,
+							"padYFraction": 0.178,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -14.137932, "dY": -4.7126727 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "twoThirds",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-happy",
+							"facing": "left",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.166, "y": 0.436 },
+							"size": 0.374,
+							"drawDepth": 1,
+							"head": { "rotate": -8.284, "scaleY": -1 },
+							"foot": { "rotate": -2.591 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-interested",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.776, "y": 0.441 },
+							"size": 0.388,
+							"head": { "rotate": 16.955 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.55, "y": 0.298 },
+							"size": 0.341,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_060~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.028,
+							"padYFraction": 0.041,
+							"widthFraction": 0.79283583,
+							"shrinkToFitText": true,
+							"pointerStyle": "none",
+							"pointerAdjust": { "dX": -7.540226, "dY": -7.5402308, "pointerOrientH": "onRight" }
+						},
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_060~2_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.08,
+							"padYFraction": 0.144,
+							"widthFraction": 0.79283583,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -7.540226, "dY": -7.5402308, "pointerOrientH": "onRight" }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"actorSlots": [
+						{
+							"role": "hero",
+							"form": "frame-skeptical",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.545, "y": 0.5 },
+							"size": 0.85,
+							"head": { "rotate": -5.51 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.193, "y": 0.32 },
+							"size": 0.638,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_061~1_hero",
+							"pointerOwner": "hero",
+							"padXFraction": 0.077,
+							"padYFraction": 0.045,
+							"widthFraction": 0.86526126,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-surprised",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.586, "y": 0.484 },
+							"size": 0.697,
+							"drawDepth": 1,
+							"head": { "rotate": -4.683 },
+							"foot": { "rotate": 5.309 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 1.416, "y": 0.393 },
+							"size": 0.518,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_062~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.168,
+							"padYFraction": 0.071,
+							"widthFraction": 0.79283583,
+							"shrinkToFitText": true
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "twoThirds",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-dubious",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.4, "y": 0.436 },
+							"size": 0.374,
+							"drawDepth": 1,
+							"head": { "rotate": 18.233, "scaleY": 1 },
+							"foot": { "rotate": -2.591 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-skeptical",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.776, "y": 0.441 },
+							"size": 0.388,
+							"head": { "rotate": -1.309 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.534, "y": 0.298 },
+							"size": 0.347,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_063~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.114,
+							"padYFraction": 0.166,
+							"widthFraction": 0.79283583,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": 16.965523, "dY": -7.5402308, "pointerOrientH": "onRight" }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "half",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-happy",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.167, "y": 0.48 },
+							"size": 0.433,
+							"drawDepth": 1,
+							"head": { "rotate": 6.803, "scaleY": 1 },
+							"foot": { "rotate": -6.558 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-interested",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.715, "y": 0.504 },
+							"size": 0.442
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.404, "y": 0.287 },
+							"size": 0.373,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_064~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.024,
+							"padYFraction": 0.032,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": 25.44828, "dY": 4.712644 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "fourth",
+					"actorSlots": [
+						{
+							"role": "hero",
+							"form": "frame-skeptical",
+							"facing": "left",
+							"equipment": {},
+							"focus": "middle",
+							"anchor": { "x": 0.455, "y": 0.453 },
+							"size": 0.799,
+							"head": { "rotate": 14.576, "scaleY": -1 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.64, "y": 0.492 },
+							"size": 0.718,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_065~1_hero",
+							"pointerOwner": "hero",
+							"padXFraction": 0.048,
+							"padYFraction": 0.108,
+							"widthFraction": 0.8911139,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "fourth",
+					"actorSlots": [
+						{
+							"role": "hero",
+							"form": "frame-grim",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.577, "y": 0.527 },
+							"size": 1.143,
+							"head": { "rotate": 1.461, "scaleY": 1 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.557, "y": 0.355 },
+							"size": 0.806,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_066~1_hero",
+							"pointerOwner": "hero",
+							"padXFraction": 0.058,
+							"padYFraction": 0.051,
+							"widthFraction": 0.8911139,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "fourth",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-interested",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.436, "y": 0.487 },
+							"size": 0.884,
+							"drawDepth": 1,
+							"head": { "rotate": -4.683 },
+							"foot": { "rotate": 2.667 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 1.317, "y": 0.405 },
+							"size": 0.727,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_067~1_npc",
+							"pointerOwner": "npc",
+							"location": "topRight",
+							"padXFraction": 0.058,
+							"padYFraction": 0.08,
+							"widthFraction": 0.9261577,
+							"shrinkToFitText": true
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "fourth",
+					"actorSlots": [
+						{
+							"role": "hero",
+							"form": "frame-grim",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.732, "y": 0.517 },
+							"size": 0.969,
+							"head": { "rotate": 3.662, "scaleY": 1 },
+							"foot": { "rotate": -8.799 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.511, "y": 0.324 },
+							"size": 0.745,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_068~1_hero",
+							"pointerOwner": "hero",
+							"padXFraction": 0.033,
+							"padYFraction": 0.048,
+							"widthFraction": 0.971214,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151, "pointerOrientH": "onRight" }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "fourth",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-surprised",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.436, "y": 0.487 },
+							"size": 0.884,
+							"drawDepth": 1,
+							"head": { "rotate": -4.683 },
+							"foot": { "rotate": 2.667 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 1.392, "y": 0.401 },
+							"size": 0.791,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_069~1_npc",
+							"pointerOwner": "npc",
+							"location": "topRight",
+							"padXFraction": 0.098,
+							"padYFraction": 0.096,
+							"widthFraction": 0.8310388,
+							"shrinkToFitText": true
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "fourth",
+					"actorSlots": [
+						{
+							"role": "hero",
+							"form": "frame-grim",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.732, "y": 0.517 },
+							"size": 0.969,
+							"head": { "rotate": 9.467, "scaleY": 1 },
+							"foot": { "rotate": -8.799 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.506, "y": 0.363 },
+							"size": 0.699,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_070~1_hero",
+							"pointerOwner": "hero",
+							"padXFraction": 0.053,
+							"padYFraction": 0.054,
+							"widthFraction": 0.971214,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151, "pointerOrientH": "onRight" }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "twoThirds",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-interested",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.533, "y": 0.43 },
+							"size": 0.374,
+							"drawDepth": 1,
+							"head": { "rotate": 4.026, "scaleY": 1 },
+							"foot": { "rotate": -4.518 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-grim",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.776, "y": 0.441 },
+							"size": 0.374,
+							"head": { "rotate": 14.669, "scaleY": -1 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.491, "y": 0.256 },
+							"size": 0.345,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_071~1_hero",
+							"pointerOwner": "hero",
+							"padXFraction": 0.522,
+							"widthFraction": 0.3700752,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -46.11599, "dY": 65.62585, "pointerOrientH": "onRight" }
+						},
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_071~2_hero",
+							"pointerOwner": "hero",
+							"location": "topRight",
+							"padXFraction": 0.009,
+							"padYFraction": 0.203,
+							"widthFraction": 0.4132343,
+							"shrinkToFitText": true
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-hit",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.538, "y": 0.49 },
+							"size": 0.805,
+							"drawDepth": 1,
+							"head": { "rotate": 16.522, "scaleY": 1 },
+							"foot": { "rotate": 2.667 }
+						},
+						{
+							"assetSpec": "comic:comicEmotion_squiggleMad.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.666, "y": 0.796 },
+							"size": 0.864,
+							"nameTag": "none",
+							"foot": { "rotate": -36.25 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.462, "y": 0.346 },
+							"size": 0.582,
+							"nameTag": "none"
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "half",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-scared",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.133, "y": 0.521 },
+							"size": 0.659,
+							"drawDepth": 1,
+							"head": { "rotate": 4.026, "scaleY": 1 },
+							"foot": { "rotate": -4.518 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-grim",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.734, "y": 0.548 },
+							"size": 0.66,
+							"head": { "rotate": 14.669, "scaleY": -1 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.058, "y": 0.301 },
+							"size": 0.508,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_073~1_npc",
+							"pointerOwner": "npc"
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "half",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-scared",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.133, "y": 0.521 },
+							"size": 0.659,
+							"drawDepth": 1,
+							"head": { "rotate": 4.026, "scaleY": 1 },
+							"foot": { "rotate": -6.568 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-skeptical",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.769, "y": 0.535 },
+							"size": 0.66,
+							"head": { "rotate": 0.387, "scaleY": 1 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.087, "y": 0.263 },
+							"size": 0.543,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_074~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.066,
+							"padYFraction": 0.061,
+							"widthFraction": 0.58925384,
+							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
+						},
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_074~2_hero",
+							"pointerOwner": "hero",
+							"location": "bottomRight",
+							"padXFraction": 0.389,
+							"padYFraction": 0.191,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -3.7701154, "dY": 3.7701154 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "full",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-sad",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.553, "y": 0.509 },
+							"size": 0.659,
+							"drawDepth": 1,
+							"head": { "rotate": -2.418, "scaleY": -1 },
+							"foot": { "rotate": -6.568 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-interested",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.82, "y": 0.513 },
+							"size": 0.66,
+							"head": { "rotate": 0.387, "scaleY": 1 }
+						},
+						{
+							"assetSpec": "comic:gradientOutside.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.305, "y": 0.713 },
+							"nameTag": "none",
+							"color": { "r": "0", "g": "0", "b": "0", "a": "1" }
+						},
+						{
+							"assetSpec": "comic:gradientLinear.png",
+							"role": null,
+							"facing": "left",
+							"focus": "foot",
+							"anchor": { "x": 0.92, "y": 0.446 },
+							"nameTag": "none",
+							"color": { "r": "0", "g": "0", "b": "0", "a": "1" }
+						},
+						{
+							"assetSpec": "comic:figure_monsterShadows1.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.224, "y": 0.418 },
+							"size": 0.469,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_075~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.233,
+							"padYFraction": 0.045,
+							"widthFraction": 0.71181005,
+							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "half",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-scared",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.133, "y": 0.521 },
+							"size": 0.659,
+							"drawDepth": 1,
+							"head": { "rotate": 5.752, "scaleY": 1 },
+							"foot": { "rotate": -6.568 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-skeptical",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.769, "y": 0.535 },
+							"size": 0.66,
+							"head": { "rotate": 0.387, "scaleY": 1 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.095, "y": 0.275 },
+							"size": 0.527,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_076~1_npc",
+							"pointerOwner": "npc",
+							"location": "bottomLeft",
+							"padXFraction": 0.276,
+							"padYFraction": 0.055,
+							"widthFraction": 0.58925384,
+							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
+						},
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_076~2_hero",
+							"pointerOwner": "hero",
+							"padXFraction": 0.129,
+							"padYFraction": 0.063,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -3.7701154, "dY": 3.7701154 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "fourth",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-interested",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.133, "y": 0.521 },
+							"size": 1.006,
+							"drawDepth": 1,
+							"head": { "rotate": -34.273, "scaleY": 1 },
+							"foot": { "rotate": -6.568 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.334, "y": 0.302 },
+							"size": 0.838,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_077~1_npc",
+							"pointerOwner": "npc",
+							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "fourth",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-grim",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.156, "y": 0.512 },
+							"size": 1.006,
+							"drawDepth": 1,
+							"head": { "rotate": -4.054, "scaleY": 1 },
+							"foot": { "rotate": -6.568 }
+						},
+						{
+							"assetSpec": "comic:merchantCart.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": -0.265, "y": 0.329 },
+							"size": 0.775,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_078~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.36,
+							"padYFraction": 0.077,
+							"widthFraction": 0.54443055,
+							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "twoThirds",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-grim",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.555, "y": 0.427 },
+							"size": 0.374,
+							"drawDepth": 1,
+							"head": { "rotate": 4.026, "scaleY": 1 },
+							"foot": { "rotate": -4.518 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-interested",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.776, "y": 0.441 },
+							"size": 0.374,
+							"head": { "rotate": -5.851, "scaleY": 1 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.383, "y": 0.225 },
+							"size": 0.328,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_079~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.039,
+							"padYFraction": 0.048,
+							"widthFraction": 0.9437804,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": 3.8146973E-6, "dY": -2.8275867, "pointerOrientH": "onRight" }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-dubious",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.133, "y": 0.521 },
+							"size": 0.659,
+							"drawDepth": 1,
+							"head": { "rotate": 5.752, "scaleY": 1 },
+							"foot": { "rotate": -6.568 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-skeptical",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.769, "y": 0.535 },
+							"size": 0.66,
+							"head": { "rotate": 0.387, "scaleY": 1 }
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_080~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.049,
+							"padYFraction": 0.059,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": -3.7701154, "dY": 3.7701154 }
+						}
+					]
+				}
+			},
+			{
+				"class": "comicNode_Panel",
+				"panel": {
+					"size": "full",
+					"showNameTags": false,
+					"actorSlots": [
+						{
+							"role": "npc",
+							"form": "frame-scared",
+							"equipment": {
+								"mode": "removeWeapons",
+								"equipItemsById": [ "augment_cloakWilderness" ]
+							},
+							"anchor": { "x": 0.692, "y": 0.421 },
+							"size": 0.392,
+							"drawDepth": 1,
+							"head": { "rotate": 4.026, "scaleY": -1 },
+							"foot": { "rotate": -4.518 }
+						},
+						{
+							"role": "hero",
+							"form": "frame-interested",
+							"facing": "left",
+							"equipment": {},
+							"anchor": { "x": 0.55, "y": 0.406 },
+							"size": 0.374,
+							"head": { "rotate": 10.035, "scaleY": 1 }
+						},
+						{
+							"assetSpec": "comic:merchantCart2.png",
+							"role": null,
+							"focus": "foot",
+							"anchor": { "x": 0.395, "y": 0.271 },
+							"size": 0.362,
+							"nameTag": "none"
+						}
+					],
+					"textSlots": [
+						{
+							"textSourceFile": "arriveAtSite/theMerchant",
+							"textKey": "~01~prompt~panel_081~1_npc",
+							"pointerOwner": "npc",
+							"padXFraction": 0.382,
+							"padYFraction": 0.147,
+							"widthFraction": 0.49489352,
+							"shrinkToFitText": true,
+							"pointerAdjust": { "dX": 3.8146973E-6, "dY": -2.8275867, "pointerOrientH": "onRight" }
+						}
+					]
+				}
+			}
 					],
 					[
 						{
@@ -2574,1126 +3693,6 @@
 						}
 					]
 				]
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "half",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-happy",
-							"facing": "left",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.785, "y": 0.503 },
-							"size": 0.52,
-							"drawDepth": 1,
-							"head": { "rotate": -32.758, "scaleY": -1 },
-							"foot": { "rotate": 2.774 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.472, "y": 0.374 },
-							"size": 0.399,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_058~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.084,
-							"padYFraction": 0.058,
-							"widthFraction": 0.79283583,
-							"shrinkToFitText": true
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "half",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-joke",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.169, "y": 0.515 },
-							"size": 0.675,
-							"drawDepth": 1,
-							"head": { "rotate": -8.284, "scaleY": 1 },
-							"foot": { "rotate": -6.558 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-interested",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.766, "y": 0.504 },
-							"size": 0.659
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_059~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.084,
-							"padYFraction": 0.058,
-							"widthFraction": 0.79283583,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -36.75862, "dY": 9.425288 }
-						},
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_059~2_hero",
-							"pointerOwner": "hero",
-							"padXFraction": 0.527,
-							"padYFraction": 0.178,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -14.137932, "dY": -4.7126727 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "twoThirds",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-happy",
-							"facing": "left",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.166, "y": 0.436 },
-							"size": 0.374,
-							"drawDepth": 1,
-							"head": { "rotate": -8.284, "scaleY": -1 },
-							"foot": { "rotate": -2.591 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-interested",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.776, "y": 0.441 },
-							"size": 0.388,
-							"head": { "rotate": 16.955 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.55, "y": 0.298 },
-							"size": 0.341,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_060~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.028,
-							"padYFraction": 0.041,
-							"widthFraction": 0.79283583,
-							"shrinkToFitText": true,
-							"pointerStyle": "none",
-							"pointerAdjust": { "dX": -7.540226, "dY": -7.5402308, "pointerOrientH": "onRight" }
-						},
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_060~2_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.08,
-							"padYFraction": 0.144,
-							"widthFraction": 0.79283583,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -7.540226, "dY": -7.5402308, "pointerOrientH": "onRight" }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"actorSlots": [
-						{
-							"role": "hero",
-							"form": "frame-skeptical",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.545, "y": 0.5 },
-							"size": 0.85,
-							"head": { "rotate": -5.51 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.193, "y": 0.32 },
-							"size": 0.638,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_061~1_hero",
-							"pointerOwner": "hero",
-							"padXFraction": 0.077,
-							"padYFraction": 0.045,
-							"widthFraction": 0.86526126,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-surprised",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.586, "y": 0.484 },
-							"size": 0.697,
-							"drawDepth": 1,
-							"head": { "rotate": -4.683 },
-							"foot": { "rotate": 5.309 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 1.416, "y": 0.393 },
-							"size": 0.518,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_062~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.168,
-							"padYFraction": 0.071,
-							"widthFraction": 0.79283583,
-							"shrinkToFitText": true
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "twoThirds",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-dubious",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.4, "y": 0.436 },
-							"size": 0.374,
-							"drawDepth": 1,
-							"head": { "rotate": 18.233, "scaleY": 1 },
-							"foot": { "rotate": -2.591 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-skeptical",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.776, "y": 0.441 },
-							"size": 0.388,
-							"head": { "rotate": -1.309 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.534, "y": 0.298 },
-							"size": 0.347,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_063~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.114,
-							"padYFraction": 0.166,
-							"widthFraction": 0.79283583,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": 16.965523, "dY": -7.5402308, "pointerOrientH": "onRight" }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "half",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-happy",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.167, "y": 0.48 },
-							"size": 0.433,
-							"drawDepth": 1,
-							"head": { "rotate": 6.803, "scaleY": 1 },
-							"foot": { "rotate": -6.558 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-interested",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.715, "y": 0.504 },
-							"size": 0.442
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.404, "y": 0.287 },
-							"size": 0.373,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_064~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.024,
-							"padYFraction": 0.032,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": 25.44828, "dY": 4.712644 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "fourth",
-					"actorSlots": [
-						{
-							"role": "hero",
-							"form": "frame-skeptical",
-							"facing": "left",
-							"equipment": {},
-							"focus": "middle",
-							"anchor": { "x": 0.455, "y": 0.453 },
-							"size": 0.799,
-							"head": { "rotate": 14.576, "scaleY": -1 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.64, "y": 0.492 },
-							"size": 0.718,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_065~1_hero",
-							"pointerOwner": "hero",
-							"padXFraction": 0.048,
-							"padYFraction": 0.108,
-							"widthFraction": 0.8911139,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "fourth",
-					"actorSlots": [
-						{
-							"role": "hero",
-							"form": "frame-grim",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.577, "y": 0.527 },
-							"size": 1.143,
-							"head": { "rotate": 1.461, "scaleY": 1 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.557, "y": 0.355 },
-							"size": 0.806,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_066~1_hero",
-							"pointerOwner": "hero",
-							"padXFraction": 0.058,
-							"padYFraction": 0.051,
-							"widthFraction": 0.8911139,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "fourth",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-interested",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.436, "y": 0.487 },
-							"size": 0.884,
-							"drawDepth": 1,
-							"head": { "rotate": -4.683 },
-							"foot": { "rotate": 2.667 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 1.317, "y": 0.405 },
-							"size": 0.727,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_067~1_npc",
-							"pointerOwner": "npc",
-							"location": "topRight",
-							"padXFraction": 0.058,
-							"padYFraction": 0.08,
-							"widthFraction": 0.9261577,
-							"shrinkToFitText": true
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "fourth",
-					"actorSlots": [
-						{
-							"role": "hero",
-							"form": "frame-grim",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.732, "y": 0.517 },
-							"size": 0.969,
-							"head": { "rotate": 3.662, "scaleY": 1 },
-							"foot": { "rotate": -8.799 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.511, "y": 0.324 },
-							"size": 0.745,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_068~1_hero",
-							"pointerOwner": "hero",
-							"padXFraction": 0.033,
-							"padYFraction": 0.048,
-							"widthFraction": 0.971214,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151, "pointerOrientH": "onRight" }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "fourth",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-surprised",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.436, "y": 0.487 },
-							"size": 0.884,
-							"drawDepth": 1,
-							"head": { "rotate": -4.683 },
-							"foot": { "rotate": 2.667 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 1.392, "y": 0.401 },
-							"size": 0.791,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_069~1_npc",
-							"pointerOwner": "npc",
-							"location": "topRight",
-							"padXFraction": 0.098,
-							"padYFraction": 0.096,
-							"widthFraction": 0.8310388,
-							"shrinkToFitText": true
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "fourth",
-					"actorSlots": [
-						{
-							"role": "hero",
-							"form": "frame-grim",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.732, "y": 0.517 },
-							"size": 0.969,
-							"head": { "rotate": 9.467, "scaleY": 1 },
-							"foot": { "rotate": -8.799 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.506, "y": 0.363 },
-							"size": 0.699,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_070~1_hero",
-							"pointerOwner": "hero",
-							"padXFraction": 0.053,
-							"padYFraction": 0.054,
-							"widthFraction": 0.971214,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -11.310346, "dY": -3.7701151, "pointerOrientH": "onRight" }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "twoThirds",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-interested",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.533, "y": 0.43 },
-							"size": 0.374,
-							"drawDepth": 1,
-							"head": { "rotate": 4.026, "scaleY": 1 },
-							"foot": { "rotate": -4.518 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-grim",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.776, "y": 0.441 },
-							"size": 0.374,
-							"head": { "rotate": 14.669, "scaleY": -1 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.491, "y": 0.256 },
-							"size": 0.345,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_071~1_hero",
-							"pointerOwner": "hero",
-							"padXFraction": 0.522,
-							"widthFraction": 0.3700752,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -46.11599, "dY": 65.62585, "pointerOrientH": "onRight" }
-						},
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_071~2_hero",
-							"pointerOwner": "hero",
-							"location": "topRight",
-							"padXFraction": 0.009,
-							"padYFraction": 0.203,
-							"widthFraction": 0.4132343,
-							"shrinkToFitText": true
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-hit",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.538, "y": 0.49 },
-							"size": 0.805,
-							"drawDepth": 1,
-							"head": { "rotate": 16.522, "scaleY": 1 },
-							"foot": { "rotate": 2.667 }
-						},
-						{
-							"assetSpec": "comic:comicEmotion_squiggleMad.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.666, "y": 0.796 },
-							"size": 0.864,
-							"nameTag": "none",
-							"foot": { "rotate": -36.25 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.462, "y": 0.346 },
-							"size": 0.582,
-							"nameTag": "none"
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "half",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-scared",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.133, "y": 0.521 },
-							"size": 0.659,
-							"drawDepth": 1,
-							"head": { "rotate": 4.026, "scaleY": 1 },
-							"foot": { "rotate": -4.518 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-grim",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.734, "y": 0.548 },
-							"size": 0.66,
-							"head": { "rotate": 14.669, "scaleY": -1 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.058, "y": 0.301 },
-							"size": 0.508,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_073~1_npc",
-							"pointerOwner": "npc"
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "half",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-scared",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.133, "y": 0.521 },
-							"size": 0.659,
-							"drawDepth": 1,
-							"head": { "rotate": 4.026, "scaleY": 1 },
-							"foot": { "rotate": -6.568 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-skeptical",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.769, "y": 0.535 },
-							"size": 0.66,
-							"head": { "rotate": 0.387, "scaleY": 1 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.087, "y": 0.263 },
-							"size": 0.543,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_074~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.066,
-							"padYFraction": 0.061,
-							"widthFraction": 0.58925384,
-							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
-						},
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_074~2_hero",
-							"pointerOwner": "hero",
-							"location": "bottomRight",
-							"padXFraction": 0.389,
-							"padYFraction": 0.191,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -3.7701154, "dY": 3.7701154 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "full",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-sad",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.553, "y": 0.509 },
-							"size": 0.659,
-							"drawDepth": 1,
-							"head": { "rotate": -2.418, "scaleY": -1 },
-							"foot": { "rotate": -6.568 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-interested",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.82, "y": 0.513 },
-							"size": 0.66,
-							"head": { "rotate": 0.387, "scaleY": 1 }
-						},
-						{
-							"assetSpec": "comic:gradientOutside.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.305, "y": 0.713 },
-							"nameTag": "none",
-							"color": { "r": "0", "g": "0", "b": "0", "a": "1" }
-						},
-						{
-							"assetSpec": "comic:gradientLinear.png",
-							"role": null,
-							"facing": "left",
-							"focus": "foot",
-							"anchor": { "x": 0.92, "y": 0.446 },
-							"nameTag": "none",
-							"color": { "r": "0", "g": "0", "b": "0", "a": "1" }
-						},
-						{
-							"assetSpec": "comic:figure_monsterShadows1.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.224, "y": 0.418 },
-							"size": 0.469,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_075~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.233,
-							"padYFraction": 0.045,
-							"widthFraction": 0.71181005,
-							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "half",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-scared",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.133, "y": 0.521 },
-							"size": 0.659,
-							"drawDepth": 1,
-							"head": { "rotate": 5.752, "scaleY": 1 },
-							"foot": { "rotate": -6.568 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-skeptical",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.769, "y": 0.535 },
-							"size": 0.66,
-							"head": { "rotate": 0.387, "scaleY": 1 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.095, "y": 0.275 },
-							"size": 0.527,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_076~1_npc",
-							"pointerOwner": "npc",
-							"location": "bottomLeft",
-							"padXFraction": 0.276,
-							"padYFraction": 0.055,
-							"widthFraction": 0.58925384,
-							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
-						},
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_076~2_hero",
-							"pointerOwner": "hero",
-							"padXFraction": 0.129,
-							"padYFraction": 0.063,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -3.7701154, "dY": 3.7701154 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "fourth",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-interested",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.133, "y": 0.521 },
-							"size": 1.006,
-							"drawDepth": 1,
-							"head": { "rotate": -34.273, "scaleY": 1 },
-							"foot": { "rotate": -6.568 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.334, "y": 0.302 },
-							"size": 0.838,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_077~1_npc",
-							"pointerOwner": "npc",
-							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "fourth",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-grim",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.156, "y": 0.512 },
-							"size": 1.006,
-							"drawDepth": 1,
-							"head": { "rotate": -4.054, "scaleY": 1 },
-							"foot": { "rotate": -6.568 }
-						},
-						{
-							"assetSpec": "comic:merchantCart.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": -0.265, "y": 0.329 },
-							"size": 0.775,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_078~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.36,
-							"padYFraction": 0.077,
-							"widthFraction": 0.54443055,
-							"pointerAdjust": { "dX": 8.482759, "dY": 1.8850577 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "twoThirds",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-grim",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.555, "y": 0.427 },
-							"size": 0.374,
-							"drawDepth": 1,
-							"head": { "rotate": 4.026, "scaleY": 1 },
-							"foot": { "rotate": -4.518 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-interested",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.776, "y": 0.441 },
-							"size": 0.374,
-							"head": { "rotate": -5.851, "scaleY": 1 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.383, "y": 0.225 },
-							"size": 0.328,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_079~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.039,
-							"padYFraction": 0.048,
-							"widthFraction": 0.9437804,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": 3.8146973E-6, "dY": -2.8275867, "pointerOrientH": "onRight" }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-dubious",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.133, "y": 0.521 },
-							"size": 0.659,
-							"drawDepth": 1,
-							"head": { "rotate": 5.752, "scaleY": 1 },
-							"foot": { "rotate": -6.568 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-skeptical",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.769, "y": 0.535 },
-							"size": 0.66,
-							"head": { "rotate": 0.387, "scaleY": 1 }
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_080~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.049,
-							"padYFraction": 0.059,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": -3.7701154, "dY": 3.7701154 }
-						}
-					]
-				}
-			},
-			{
-				"class": "comicNode_Panel",
-				"panel": {
-					"size": "full",
-					"showNameTags": false,
-					"actorSlots": [
-						{
-							"role": "npc",
-							"form": "frame-scared",
-							"equipment": {
-								"mode": "removeWeapons",
-								"equipItemsById": [ "augment_cloakWilderness" ]
-							},
-							"anchor": { "x": 0.692, "y": 0.421 },
-							"size": 0.392,
-							"drawDepth": 1,
-							"head": { "rotate": 4.026, "scaleY": -1 },
-							"foot": { "rotate": -4.518 }
-						},
-						{
-							"role": "hero",
-							"form": "frame-interested",
-							"facing": "left",
-							"equipment": {},
-							"anchor": { "x": 0.55, "y": 0.406 },
-							"size": 0.374,
-							"head": { "rotate": 10.035, "scaleY": 1 }
-						},
-						{
-							"assetSpec": "comic:merchantCart2.png",
-							"role": null,
-							"focus": "foot",
-							"anchor": { "x": 0.395, "y": 0.271 },
-							"size": 0.362,
-							"nameTag": "none"
-						}
-					],
-					"textSlots": [
-						{
-							"textSourceFile": "arriveAtSite/theMerchant",
-							"textKey": "~01~prompt~panel_081~1_npc",
-							"pointerOwner": "npc",
-							"padXFraction": 0.382,
-							"padYFraction": 0.147,
-							"widthFraction": 0.49489352,
-							"shrinkToFitText": true,
-							"pointerAdjust": { "dX": 3.8146973E-6, "dY": -2.8275867, "pointerOrientH": "onRight" }
-						}
-					]
-				}
 			}
 		],
 		"options": [
