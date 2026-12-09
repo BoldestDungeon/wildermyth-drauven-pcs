@@ -13,34 +13,36 @@
 		"layers": [
 			{
 				"name": "tailSnakeRattlerA_Untinted",
-				"depth": 101,
+				"depth": 109,
 				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
 			},
 			{
 				"name": "tailSnakeRattlerA_Skin",
-				"depth": 100.9,
-				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
-			},
-			{
-				"name": "tailSnakeRattlerB_Texture",
-				"depth": 100.8,
+				"tint": "skin",
+				"depth": 108,
 				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
 			},
 			{
 				"name": "tailSnakeRattlerB_Untinted",
-				"depth": 100.7,
+				"depth": 107,
 				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
 			},
 			{
-				"name": "tailSnakeRattlerB_Tint 1",
+				"name": "tailSnakeRattlerB_Texture",
+				"tint": "skin",
+				"tintAmount": 0.5,
+				"depth": 104
+			},
+			{
+				"name": "tailSnakeRattlerB_Tint",
 				"tint": "primary",
-				"depth": 100.6,
+				"depth": 103,
 				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
 			},
 			{
 				"name": "tailSnakeRattlerB_Skin",
 				"tint": "skin",
-				"depth": 100.5,
+				"depth": 100,
 				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
 			}
 		],
