@@ -1,0 +1,25 @@
+{
+	"id": "druvtail",
+	"name": "Secondhand Tail",
+	"blurb": "<self> has a seconhand Drauven tail.",
+
+	"forbidCombineWith": [],
+
+	"pieces": [
+
+		{
+			"id": "tail",
+			"name": "Secondhand Druvtail",
+			"blurb": "<self> bought a tail that somedrauv else had traded in.",
+			"slots": ["tail"],
+			"effects": [],
+			"layers": [
+				{
+					"name": "tailDrauven",
+					"depth": 101,
+					"ifNoOwnerAspect": "themeSkin_druvtail*"
+				}
+			]
+		}
+	]
+}

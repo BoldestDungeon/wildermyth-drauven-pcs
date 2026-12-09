@@ -1,0 +1,25 @@
+{
+	"id": "rattlesnake",
+	"name": "Rattler",
+	"blurb": "<self> has a foreboding noisemaker.",
+
+	"forbidCombineWith": [],
+
+	"pieces": [
+
+		{
+			"id": "tail",
+			"name": "Rattlesnake Tail",
+			"blurb": "<self> has a rattlesnake tail.",
+			"slots": ["tail"],
+			"effects": [],
+			"layers": [
+				{
+					"name": "tailRattlesnake",
+					"depth": 101,
+					"ifNoOwnerAspect": "themeSkin_rattlesnake*"
+				}
+			]
+		}
+	]
+}

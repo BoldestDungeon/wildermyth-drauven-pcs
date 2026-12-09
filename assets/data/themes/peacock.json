@@ -1,0 +1,25 @@
+{
+	"id": "peacock",
+	"name": "Peacocky",
+	"blurb": "<self> has a magnificent fan.",
+
+	"forbidCombineWith": [],
+
+	"pieces": [
+
+		{
+			"id": "tail",
+			"name": "Peacock Tail",
+			"blurb": "<self> has a peacock fan.",
+			"slots": ["tail"],
+			"effects": [],
+			"layers": [
+				{
+					"name": "tailPeacock",
+					"depth": 101,
+					"ifNoOwnerAspect": "themeSkin_peacock*"
+				}
+			]
+		}
+	]
+}
