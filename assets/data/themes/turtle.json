@@ -553,24 +553,24 @@
 				"tint": "skin",
 				"tintAmount": 0.75,
 				"depth": 61,
-				"ifNoOwnerAspects": ["turtleShellWithdrawn"],
-				"ifNoOwnerAspect": "themeSkin_turtle*"
+				"ifNoOwnerAspect": "themeSkin_turtle*",
+				"ifNoOwnerAspects": [ "turtleShellWithdrawn" ]
 			},
 			{
 				"name": "shell_turtleSnapper_texture",
 				"tint": "skin",
 				"tintAmount": 0.5,
 				"depth": 62,
-				"ifNoOwnerAspects": ["turtleShellWithdrawn"],
-				"ifNoOwnerAspect": "themeSkin_turtle*"
+				"ifNoOwnerAspect": "themeSkin_turtle*",
+				"ifNoOwnerAspects": [ "turtleShellWithdrawn" ]
 			},
 			{
 				"name": "shell_turtleSnapper_Untinted",
 				"tint": "primary",
 				"tintAmount": 0.45,
 				"depth": 63,
-				"ifNoOwnerAspects": ["turtleShellWithdrawn"],
-				"ifNoOwnerAspect": "themeSkin_turtle*"
+				"ifNoOwnerAspect": "themeSkin_turtle*",
+				"ifNoOwnerAspects": [ "turtleShellWithdrawn" ]
 			},
 			{
 				"name": "shell_turtleSnapper_Skin",
@@ -601,24 +601,24 @@
 				"tint": "skin",
 				"tintAmount": 0.2,
 				"depth": 1601,
-				"ifNoOwnerAspects": ["turtleShellWithdrawn"],
-				"ifNoOwnerAspect": "themeSkin_turtle*"
+				"ifNoOwnerAspect": "themeSkin_turtle*",
+				"ifNoOwnerAspects": [ "turtleShellWithdrawn" ]
 			},
 			{
 				"name": "shellFront_turtleSnapper_texture",
 				"tint": "skin",
 				"tintAmount": 0.3,
 				"depth": 1602,
-				"ifNoOwnerAspects": ["turtleShellWithdrawn"],
-				"ifNoOwnerAspect": "themeSkin_turtle*"
+				"ifNoOwnerAspect": "themeSkin_turtle*",
+				"ifNoOwnerAspects": [ "turtleShellWithdrawn" ]
 			},
 			{
 				"name": "shellFront_turtleSnapper_Untinted",
 				"tint": "primary",
 				"tintAmount": 0.65,
 				"depth": 1603,
-				"ifNoOwnerAspects": ["turtleShellWithdrawn"],
-				"ifNoOwnerAspect": "themeSkin_turtle*"
+				"ifNoOwnerAspect": "themeSkin_turtle*",
+				"ifNoOwnerAspects": [ "turtleShellWithdrawn" ]
 			},
 			{
 				"name": "shellFront_turtleSnapper_Skin",
@@ -646,26 +646,26 @@
 			},
 			{
 				"name": "shellFront_turtleSnapper_Left_Skin",
-				"ifOwnerAspect": "turtleShellWithdrawn",
 				"tint": "skin",
 				"tintAmount": 0.2,
 				"depth": 3991,
+				"ifOwnerAspect": "turtleShellWithdrawn",
 				"ifNoOwnerAspect": "themeSkin_turtle*"
 			},
 			{
 				"name": "shellFront_turtleSnapper_Left_texture",
-				"ifOwnerAspect": "turtleShellWithdrawn",
 				"tint": "skin",
 				"tintAmount": 0.3,
 				"depth": 3992,
+				"ifOwnerAspect": "turtleShellWithdrawn",
 				"ifNoOwnerAspect": "themeSkin_turtle*"
 			},
 			{
 				"name": "shellFront_turtleSnapper_Left_Untinted",
-				"ifOwnerAspect": "turtleShellWithdrawn",
 				"tint": "primary",
 				"tintAmount": 0.65,
 				"depth": 3993,
+				"ifOwnerAspect": "turtleShellWithdrawn",
 				"ifNoOwnerAspect": "themeSkin_turtle*"
 			}
 		],

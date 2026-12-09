@@ -1,25 +1,50 @@
 {
-	"id": "rattlesnake",
-	"name": "Rattler",
-	"blurb": "<self> has a foreboding noisemaker.",
-
-	"forbidCombineWith": [],
-
-	"pieces": [
-
-		{
-			"id": "tail",
-			"name": "Rattlesnake Tail",
-			"blurb": "<self> has a rattlesnake tail.",
-			"slots": ["tail"],
-			"effects": [],
-			"layers": [
-				{
-					"name": "tailRattlesnake",
-					"depth": 101,
-					"ifNoOwnerAspect": "themeSkin_rattlesnake*"
-				}
-			]
-		}
-	]
+"id": "rattlesnake",
+"name": "Rattler",
+"blurb": "<self> has a foreboding noisemaker.",
+"modId": "wildermyth-drauven-pcs",
+"forbidCombineWith": [],
+"pieces": [
+	{
+		"id": "tail",
+		"name": "Rattlesnake Tail",
+		"blurb": "<self> has a rattlesnake tail.",
+		"slots": [ "tail" ],
+		"layers": [
+			{
+				"name": "tailSnakeRattlerA_Untinted",
+				"depth": 101,
+				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
+			},
+			{
+				"name": "tailSnakeRattlerA_Skin",
+				"depth": 100.9,
+				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
+			},
+			{
+				"name": "tailSnakeRattlerB_Texture",
+				"depth": 100.8,
+				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
+			},
+			{
+				"name": "tailSnakeRattlerB_Untinted",
+				"depth": 100.7,
+				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
+			},
+			{
+				"name": "tailSnakeRattlerB_Tint 1",
+				"tint": "primary",
+				"depth": 100.6,
+				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
+			},
+			{
+				"name": "tailSnakeRattlerB_Skin",
+				"tint": "skin",
+				"depth": 100.5,
+				"ifNoOwnerAspect": "themeSkin_rattlesnake*"
+			}
+		],
+		"effects": []
+	}
+]
 }

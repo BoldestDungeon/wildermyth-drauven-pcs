@@ -1,0 +1,19 @@
+{
+"id": "sharky",
+"name": "Sharky",
+"blurb": "DUN dun.",
+"modId": "wildermyth-drauven-pcs",
+"forbidCombineWith": [],
+"pieces": [
+	{
+		"id": "tail",
+		"name": "Shark Tail",
+		"blurb": "<self> has a shark tail.",
+		"slots": [ "tail" ],
+		"layers": [
+			{ "name": "tailShark", "depth": 101, "ifNoOwnerAspect": "themeSkin_shark*" }
+		],
+		"effects": []
+	}
+]
+}
