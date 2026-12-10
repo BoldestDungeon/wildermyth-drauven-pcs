@@ -1,0 +1,80 @@
+{
+"id": "alarmingRattleActivate",
+"info": {
+	"dataVersion": 1,
+	"sourceFile": "themeAbilities/alarmingRattleActivate",
+	"tags": [ "guardian", "sneaky" ]
+},
+"type": "REGION_TRIGGER",
+"verb": "ATTACK",
+"ability": { "category": "attackAbility", "priority": "1" },
+"targets": [
+	{ "template": "SELF" },
+	{
+		"template": "MELEE_WEAPON",
+		"choose": "ANY",
+		"aspects": [ "weapon", "MAIN_HAND", "melee" ]
+	},
+	{
+		"template": "INTERLOPER",
+		"aspects": [ "alive", "ENEMY" ],
+		"aspectValues": [
+			{ "id": "rattlesnakeAlarmedThisTurnBy", "forbidden": true, "relativeTo": "self" }
+		],
+		"range": "2.9+self.BONUS_RANGE",
+		"lineOfSight": "NONE"
+	},
+	{
+		"role": "targetTile",
+		"template": "TILE",
+		"relativeTo": "target",
+		"range": null,
+		"roleMustFit": "target"
+	}
+],
+"outcomes": [
+	{ "class": "Interrupt", "target": "target" },
+	{
+		"class": "Aspects",
+		"target": "target",
+		"addAspects": [
+			{ "id": "rattlesnakeAlarmedThisTurnBy", "value": "1", "inRelationTo": "self" }
+		]
+	},
+	{
+		"class": "AttackRoll",
+		"audioOverride": {
+			"attackStartCue": "Characters/Morthagi/sliceDice",
+			"attackHitCue": "Characters/Morthagi/sliceDice",
+			"attackDodgedCue": "Characters/Morthagi/sliceDice",
+			"attackBlockedCue": "Characters/Morthagi/sliceDice"
+		},
+		"defenderAnimationOverride": "",
+		"defenseRollTags": [ "melee" ],
+		"attackStrength": "(40 + actionRoll(self.STUNT_CHANCE/3))*self.themeDeck_rattlesnakeUpgrade",
+		"applyCover": true,
+		"onHit": {
+			"class": "DoAll",
+			"outcomes": [
+				{
+					"class": "Aspects",
+					"target": "target",
+					"addAspects": [
+						{ "id": "inFearOf", "value": "1", "inRelationTo": "self" }
+					]
+				}
+			]
+		}
+	},
+	{
+		"class": "Test",
+		"value": "self.themeDeck_rattlesnakeUpgrade",
+		"onFail": {
+			"class": "Aspects",
+			"consumeAspects": [
+				{ "id": "alarmingRattleActive", "value": "1" }
+			]
+		}
+	}
+]
+}

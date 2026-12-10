@@ -15,5 +15,26 @@
 		"effects": ["turtleShellWithdraw"],
     "abilityRequiresOneAspectOf": [ "themePiece_turtle_shell" ],
     "info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "armor" }
+  },
+  {
+    "id": "alarmingRattleActive",
+    "effects": [ "alarmingRattleRegion", "removeAtStartOfTurn" ],
+    "boostType": "ADVANTAGE",
+    "removedImportance": 0.5
+  },
+  {
+    "id": "rattlesnakeAlarmedThisTurnBy|ENTITY",
+    "parameters": [
+      { "replace": "ENTITY", "isEntity": true }
+    ],
+    "effects": [ "removeAtEndOfTurn" ]
+  },
+  {
+    "modId": "wildermyth-drauven-pcs",
+    "id": "themeDeck_rattlesnakeUpgrade",
+    "boostType": "ABILITY_MISC",
+    "legacyAbilityChoice": true,
+    "abilityRequiresOneAspectOf": [ "themePiece_rattlesnake_tail" ],
+    "info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "chaosWhorl" }
   }
 ]

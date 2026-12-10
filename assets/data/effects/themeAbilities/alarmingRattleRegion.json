@@ -1,0 +1,25 @@
+{
+"id": "alarmingRattleRegion",
+"info": { "dataVersion": 1, "sourceFile": "themeAbilities/alarmingRattleRegion" },
+"type": "REGION",
+"targets": [],
+"outcomes": [
+	{
+		"class": "DoAll",
+		"target": "self",
+		"outcomes": [
+			{
+				"class": "MapRegion",
+				"region": {
+					"id": "alarmingRattleRegion",
+					"feedbackType": "THREATEN_SECONDARY",
+					"tileFilter": "floorOrScenery",
+					"entryTriggerEffects": [ "alarmingRattleActivate" ]
+				},
+				"aura": "2.9+BONUS_RANGE",
+				"associateWithFaction": true
+			}
+		]
+	}
+]
+}
