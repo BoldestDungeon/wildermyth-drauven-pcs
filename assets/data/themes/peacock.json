@@ -1,25 +1,50 @@
 {
-	"id": "peacock",
-	"name": "Peacocky",
-	"blurb": "<self> has a magnificent fan.",
-
-	"forbidCombineWith": [],
-
-	"pieces": [
-
-		{
-			"id": "tail",
-			"name": "Peacock Tail",
-			"blurb": "<self> has a peacock fan.",
-			"slots": ["tail"],
-			"effects": [],
-			"layers": [
-				{
-					"name": "tailPeacock",
-					"depth": 101,
-					"ifNoOwnerAspect": "themeSkin_peacock*"
-				}
-			]
-		}
-	]
+"id": "peacock",
+"name": "Peacocky",
+"blurb": "<self> has a magnificent fan.",
+"modId": "wildermyth-drauven-pcs",
+"forbidCombineWith": [],
+"pieces": [
+	{
+		"id": "tail",
+		"name": "Peacock Tail",
+		"blurb": "<self> has a peacock fan.",
+		"slots": [ "tail" ],
+		"layers": [
+			{
+				"name": "tailFanPeacockA_Untinted",
+				"tint": "hair",
+				"tintAmount": 0.1,
+				"depth": 104,
+				"ifNoOwnerAspect": "themeSkin_peacock*"
+			},
+			{
+				"name": "tailFanPeacockB_Untinted",
+				"depth": 103,
+				"ifNoOwnerAspect": "themeSkin_peacock*"
+			},
+			{
+				"name": "tailFanPeacockB_Tint2",
+				"tint": "secondary",
+				"depth": 102,
+				"ifNoOwnerAspect": "themeSkin_peacock*"
+			},
+			{
+				"name": "tailFanPeacockB_Tint1",
+				"tint": "primary",
+				"tintAmount": 0.2,
+				"depth": 101,
+				"ifNoOwnerAspect": "themeSkin_peacock*"
+			},
+			{
+				"name": "tailFanPeacockB_skin",
+				"tint": "hair",
+				"tintAmount": 0.2,
+				"depth": 100,
+				"ifNoOwnerAspect": "themeSkin_peacock*"
+			}
+		],
+		"effects": []
+	}
+]
 }

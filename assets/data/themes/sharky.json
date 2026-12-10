@@ -11,7 +11,30 @@
 		"blurb": "<self> has a shark tail.",
 		"slots": [ "tail" ],
 		"layers": [
-			{ "name": "tailShark", "depth": 101, "ifNoOwnerAspect": "themeSkin_shark*" }
+			{
+				"name": "tailSharkLemon_untinted",
+				"depth": 103,
+				"ifNoOwnerAspect": "themeSkin_shark*"
+			},
+			{
+				"name": "tailSharkLemon_Tint2",
+				"tint": "secondary",
+				"depth": 102,
+				"ifNoOwnerAspect": "themeSkin_shark*"
+			},
+			{
+				"name": "tailSharkLemon_Tint1",
+				"tint": "skin",
+				"tintAmount": 0.2,
+				"depth": 101,
+				"ifNoOwnerAspect": "themeSkin_shark*"
+			},
+			{
+				"name": "tailSharkLemon_Skin",
+				"tint": "skin",
+				"depth": 100,
+				"ifNoOwnerAspect": "themeSkin_shark*"
+			}
 		],
 		"effects": []
 	}
