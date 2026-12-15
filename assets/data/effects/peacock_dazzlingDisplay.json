@@ -1,0 +1,76 @@
+{
+"id": "peacock_dazzlingDisplay",
+"info": {
+	"dataVersion": 1,
+	"sourceFile": "peacock_dazzlingDisplay",
+	"modId": "wildermyth-drauven-pcs",
+	"author": "Seaclarck",
+	"aiPriority": "1000+(100*COUNT.target)",
+	"tags": [ "okToMarkDone" ],
+	"debug": true
+},
+"type": "ABILITY",
+"verb": "MANEUVER",
+"ability": {
+	"icon": "dazzlingDisplay",
+	"priority": "1",
+	"extraUI": { "overrideRangeShown": "5+self.BONUS_RANGE" },
+	"showDescriptionInTooltip": true,
+	"cooldown": "oncePerTurn"
+},
+"targets": [
+	{
+		"template": "SELF",
+		"choose": "ALL",
+		"cost": { "class": "ActionPoints", "actionPoints": "free" },
+		"verbIs": [ "MANEUVER" ]
+	},
+	{
+		"template": "ADJACENT_ENEMY",
+		"choose": "ALL",
+		"showAnyway": true,
+		"missionFeedback": {
+			"orientTo": "self",
+			"suggestionScript": "figures.attackSuggestion",
+			"hoverScript": "figures.attackHovered",
+			"rangeFeedback": "ATTACK_SUGGESTION",
+			"suggestionFeedback": "ATTACK_SUGGESTION",
+			"hoverFeedback": "ATTACK_HOVER"
+		},
+		"aspects": [ "HOSTILE_TARGET", "alive" ],
+		"range": "5+self.BONUS_RANGE",
+		"lineOfSight": "TERRAIN_ONLY",
+		"relativeToLocation": "targetTile"
+	}
+],
+"outcomes": [
+	{
+		"class": "AttackRoll",
+		"target": "self",
+		"attackAnimationType": "melee",
+		"minimumBlockTime": "300",
+		"particles": [
+			{ "script": "baleblade_heal", "setPosition": "self", "delay": -0.25 },
+			{ "script": "chargeDust", "setPosition": "self", "delay": -0.25 },
+			{ "script": "ghostlyIdle", "setPosition": "self", "delay": -0.25 }
+		],
+		"audioOverride": {
+			"attackStartCue": "Characters/DefaultHuman/Ability_SwellSong",
+			"attackHitCue": "",
+			"attackDodgedCue": "",
+			"attackBlockedCue": ""
+		},
+		"attackerAnimationOverride": "figures.swapWeapon",
+		"flankingBoostsAttackRoll": false,
+		"defenseRollTags": [ "melee" ],
+		"attackStrength": "60+(self.STUNT_CHANCE/5)",
+		"separateRolls": true,
+		"onHit": {
+			"class": "Aspects",
+			"addAspects": [
+				{ "id": "dazed", "value": "1" }
+			]
+		}
+	}
+]
+}
