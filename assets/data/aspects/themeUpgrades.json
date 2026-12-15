@@ -1,40 +1,70 @@
 [
-  {
-    "modId": "wildermyth-drauven-pcs",
-    "id": "theme_turtle_upgrade",
-    "boostType": "ABILITY_MISC",
-    "legacyAbilityChoice": true,
-    "abilityRequiresOneAspectOf": [ "themePiece_turtle_rightArm", "themePiece_turtle_leftArm", "themePiece_turtle_head" ],
-    "info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "claw" }
-  },
-  {
-    "modId": "wildermyth-drauven-pcs",
-    "id": "theme_turtle_upgrade_turtleShellWithdraw",
-    "boostType": "ABILITY_MISC",
-    "legacyAbilityChoice": true,
-		"effects": ["turtleShellWithdraw"],
-    "abilityRequiresOneAspectOf": [ "themePiece_turtle_shell" ],
-    "info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "armor" }
-  },
-  {
-    "id": "alarmingRattleActive",
-    "effects": [ "alarmingRattleRegion", "removeAtStartOfTurn" ],
-    "boostType": "ADVANTAGE",
-    "removedImportance": 0.5
-  },
-  {
-    "id": "rattlesnakeAlarmedThisTurnBy|ENTITY",
-    "parameters": [
-      { "replace": "ENTITY", "isEntity": true }
-    ],
-    "effects": [ "removeAtEndOfTurn" ]
-  },
-  {
-    "modId": "wildermyth-drauven-pcs",
-    "id": "themeDeck_rattlesnakeUpgrade",
-    "boostType": "ABILITY_MISC",
-    "legacyAbilityChoice": true,
-    "abilityRequiresOneAspectOf": [ "themePiece_rattlesnake_tail" ],
-    "info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "chaosWhorl" }
-  }
+{
+	"modId": "wildermyth-drauven-pcs",
+	"id": "alarmingRattleActive",
+	"effects": [ "alarmingRattleRegion", "removeAtStartOfTurn" ],
+	"boostType": "ADVANTAGE",
+	"removedImportance": 0.5
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+	"id": "rattlesnakeAlarmedThisTurnBy|ENTITY",
+	"parameters": [
+		{ "replace": "ENTITY", "isEntity": true }
+	],
+	"effects": [ "removeAtEndOfTurn" ]
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+	"id": "themeDeck_druvtailUpgrade",
+	"boostType": "ABILITY_MISC",
+	"legacyAbilityChoice": true,
+	"abilityRequiresOneAspectOf": [ "_THEME_druvtail" ],
+	"info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "drauvenLegacy" }
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+	"id": "themeDeck_peacockyUpgrade",
+	"boostType": "ABILITY_MISC",
+	"legacyAbilityChoice": true,
+	"abilityRequiresOneAspectOf": [ "themePiece_peacock_tail" ],
+	"info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "dazzlingDisplay" }
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+	"id": "themeDeck_rattlesnakeUpgrade",
+	"boostType": "ABILITY_MISC",
+	"legacyAbilityChoice": true,
+	"abilityRequiresOneAspectOf": [ "themePiece_rattlesnake_tail" ],
+	"info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "warningRattle" }
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+	"id": "themeDeck_sharkyUpgrade",
+	"boostType": "ABILITY_MISC",
+	"legacyAbilityChoice": true,
+	"abilityRequiresOneAspectOf": [ "themePiece_sharky_tail" ],
+	"info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "bloodWater" }
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+	"id": "theme_turtle_upgrade",
+	"boostType": "ABILITY_MISC",
+	"legacyAbilityChoice": true,
+	"abilityRequiresOneAspectOf": [
+		"themePiece_turtle_rightArm",
+		"themePiece_turtle_leftArm",
+		"themePiece_turtle_head"
+	],
+	"info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "claw" }
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+	"id": "theme_turtle_upgrade_turtleShellWithdraw",
+	"effects": [ "turtleShellWithdraw" ],
+	"boostType": "ABILITY_MISC",
+	"legacyAbilityChoice": true,
+	"abilityRequiresOneAspectOf": [ "themePiece_turtle_shell" ],
+	"info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "armor" }
+}
 ]
