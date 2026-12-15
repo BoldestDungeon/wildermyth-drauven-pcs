@@ -1,0 +1,36 @@
+{
+"id": "sharky_roughSkin",
+"info": {
+	"dataVersion": 1,
+	"sourceFile": "sharky_roughSkin",
+	"modId": "wildermyth-drauven-pcs",
+	"author": "Seaclarck"
+},
+"type": "WAS_ATTACKED",
+"verb": "ATTACK",
+"ability": { "priority": "1" },
+"targets": [
+	{ "template": "SELF" },
+	{
+		"template": "ADJACENT_ENEMY",
+		"missionFeedback": null,
+		"injectedRole": "attacker",
+		"aspects": [ "HOSTILE_TARGET", "alive" ],
+		"notAlreadyMatchedAs": [ "self" ],
+		"range": null
+	},
+	{ "role": "subject", "template": "ABILITY", "abilityDefenseTag": "melee" }
+],
+"outcomes": [
+	{
+		"class": "Test",
+		"value": "1d3",
+		"threshold": "3",
+		"onPass": {
+			"class": "AttackRoll",
+			"showAbilityName": "always",
+			"always": { "class": "Damage", "target": "target", "amount": "1", "type": "TRUE" }
+		}
+	}
+]
+}
