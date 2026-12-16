@@ -15,8 +15,7 @@
 	"icon": "dazzlingDisplay",
 	"priority": "1",
 	"extraUI": { "overrideRangeShown": "5+self.BONUS_RANGE" },
-	"showDescriptionInTooltip": true,
-	"cooldown": "oncePerTurn"
+	"showDescriptionInTooltip": true
 },
 "targets": [
 	{
@@ -63,7 +62,7 @@
 		"attackerAnimationOverride": "figures.swapWeapon",
 		"flankingBoostsAttackRoll": false,
 		"defenseRollTags": [ "melee" ],
-		"attackStrength": "60+(self.STUNT_CHANCE/5)",
+		"attackStrength": "64+self.STUNT_CHANCE",
 		"separateRolls": true,
 		"onHit": {
 			"class": "Aspects",

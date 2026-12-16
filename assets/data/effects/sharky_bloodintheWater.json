@@ -1,0 +1,46 @@
+{
+"id": "sharky_bloodintheWater",
+"info": {
+	"dataVersion": 1,
+	"sourceFile": "sharky_bloodintheWater",
+	"modId": "wildermyth-drauven-pcs",
+	"author": "Seaclarck",
+	"debug": true
+},
+"type": "MOVE_ALONG_PATH_END",
+"verb": "MOVE",
+"targets": [
+	{
+		"template": "SELF",
+		"promptTextKey": ".target.self.promptText",
+		"choose": "BY_SCORE",
+		"scoreFunction": "1+(2*hunterDeck_thornfang_upgrade)",
+		"scoreThreshold": "thornfangUses+1",
+		"injectedRole": "self",
+		"range": "1.5"
+	},
+	{
+		"role": "foes",
+		"template": "ADJACENT_ENEMY",
+		"choose": "ANY",
+		"missionFeedback": null,
+		"line": [ "self" ],
+		"manifold": { "from": "self", "to": "foes" },
+		"onTile": "defender",
+		"aspects": [ "HOSTILE_TARGET", "alive" ],
+		"aspectValues": [
+			{ "relativeTo": "self" }
+		],
+		"aspectsOneOf": [],
+		"range": "1.5",
+		"abilityHasTag": "melee",
+		"adjacentTo": "hero",
+		"test": "LESS_THAN_OR_EQUAL_TO",
+		"a": "(HEALTH+TEMP_HP)-INJURY",
+		"b": "HEALTH-INJURY"
+	}
+],
+"outcomes": [
+	{ "class": "GrantActionPoints", "actionPoints": "1" }
+]
+}
