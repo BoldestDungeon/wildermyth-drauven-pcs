@@ -1,0 +1,46 @@
+{
+"id": "rattlesnakeAlarmPassive2",
+"info": {
+	"dataVersion": 1,
+	"sourceFile": "themeAbilities/alarmingRattlePassive2",
+	"modId": "wildermyth-drauven-pcs",
+	"aiPriority": "1500",
+	"tags": [ "sneaky" ]
+},
+"type": "ABILITY",
+"verb": "ATTACK",
+"ability": { "icon": "guardian", "priority": "1", "overrideOverlayType": "endTurn" },
+"targets": [
+	{
+		"template": "SELF",
+		"cost": { "class": "ActionPoints", "actionPoints": "free" },
+		"aspectValues": [
+			{ "id": "crystalChrysalis", "forbidden": true }
+		]
+	},
+	{
+		"template": "MELEE_WEAPON",
+		"choose": "ANY",
+		"aspects": [ "weapon", "MAIN_HAND", "melee" ]
+	},
+	{
+		"template": "TILE",
+		"choose": "ANY",
+		"showAnyway": true,
+		"missionFeedback": { "rangeFeedback": "ATTACK_RANGE", "suggestionFeedback": "ATTACK_RANGE" },
+		"minRange": "1.9",
+		"range": "2.9+self.BONUS_RANGE",
+		"tileFilter": "floor",
+		"lineOfSight": "NONE"
+	}
+],
+"outcomes": [
+	{ "class": "Animate", "script": "figures.guardEndTurn" },
+	{
+		"class": "Aspects",
+		"addAspects": [
+			{ "id": "alarmingRattleActive", "value": "1" }
+		]
+	}
+]
+}

@@ -8,14 +8,6 @@
 },
 {
 	"modId": "wildermyth-drauven-pcs",
-	"id": "rattlesnakeAlarmedThisTurnBy|ENTITY",
-	"parameters": [
-		{ "replace": "ENTITY", "isEntity": true }
-	],
-	"effects": [ "removeAtEndOfTurn" ]
-},
-{
-	"modId": "wildermyth-drauven-pcs",
 	"id": "themeDeck_druvtailUpgrade",
 	"boostType": "ABILITY_MISC",
 	"legacyAbilityChoice": true,
@@ -68,5 +60,51 @@
 	"legacyAbilityChoice": true,
 	"abilityRequiresOneAspectOf": [ "themePiece_turtle_shell" ],
 	"info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "armor" }
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+  "id": "alarmingRattlePassive1Active",
+  "effects": [ "alarmingRattlePassive1Region", "removeAtStartOfTurn" ],
+  "boostType": "ADVANTAGE",
+  "removedImportance": 0.5
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+  "id": "alarmingRattlePassive2Active",
+  "effects": [ "alarmingRattlePassive2Region", "removeAtStartOfTurn" ],
+  "boostType": "ADVANTAGE",
+  "removedImportance": 0.5
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+  "id": "rattlesnakeAlarmedThisTurnBy|ENTITY",
+  "parameters": [
+    { "replace": "ENTITY", "isEntity": true }
+  ],
+  "effects": [ "removeAtEndOfTurn" ]
+},
+{
+	"modId": "wildermyth-drauven-pcs",
+  "id": "rattlesnakeAlarmedThisCombatBy|ENTITY",
+  "parameters": [
+    { "replace": "ENTITY", "isEntity": true }
+  ],
+  "lifespan": "mission"
+},
+{
+  "modId": "wildermyth-drauven-pcs",
+  "id": "themeDeck_rattlesnakePassive1Upgrade",
+  "boostType": "ABILITY_MISC",
+  "legacyAbilityChoice": true,
+  "abilityRequiresOneAspectOf": [ "themePiece_rattlesnake_tailPassive1" ],
+  "info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "warningRattle" }
+},
+{
+  "modId": "wildermyth-drauven-pcs",
+  "id": "themeDeck_rattlesnakePassive2Upgrade",
+  "boostType": "ABILITY_MISC",
+  "legacyAbilityChoice": true,
+  "abilityRequiresOneAspectOf": [ "themePiece_rattlesnake_tailPassive2" ],
+  "info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "warningRattle" }
 }
 ]

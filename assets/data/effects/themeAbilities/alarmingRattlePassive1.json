@@ -1,0 +1,45 @@
+{
+"id": "rattlesnakeAlarmPassive1",
+"info": {
+	"dataVersion": 1,
+	"sourceFile": "themeAbilities/alarmingRattlePassive1",
+	"modId": "wildermyth-drauven-pcs",
+	"aiPriority": "1500",
+	"tags": [ "sneaky" ]
+},
+"type": "TURN_END",
+"verb": "MANEUVER",
+"ability": { "priority": "1" },
+"targets": [
+	{
+		"template": "SELF",
+		"aspectValues": [
+			{ "id": "crystalChrysalis", "forbidden": true }
+		]
+	},
+	{
+		"template": "MELEE_WEAPON",
+		"choose": "ANY",
+		"aspects": [ "weapon", "MAIN_HAND", "melee" ]
+	},
+	{
+		"template": "TILE",
+		"choose": "ANY",
+		"showAnyway": true,
+		"missionFeedback": { "rangeFeedback": "ATTACK_RANGE", "suggestionFeedback": "ATTACK_RANGE" },
+		"minRange": "1.9",
+		"range": "2.9+self.BONUS_RANGE",
+		"tileFilter": "floor",
+		"lineOfSight": "NONE"
+	}
+],
+"outcomes": [
+	{ "class": "Animate", "script": "figures.guardEndTurn" },
+	{
+		"class": "Aspects",
+		"addAspects": [
+			{ "id": "alarmingRattlePassive1Active", "value": "1" }
+		]
+	}
+]
+}

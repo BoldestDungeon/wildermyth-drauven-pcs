@@ -22,6 +22,7 @@
 			{ "id": "rattlesnakeAlarmedThisTurnBy", "forbidden": true, "relativeTo": "self" }
 		],
 		"range": "2.9+self.BONUS_RANGE",
+		"minRange": "1.9",
 		"lineOfSight": "NONE"
 	},
 	{

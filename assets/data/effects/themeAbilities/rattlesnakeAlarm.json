@@ -30,7 +30,8 @@
 		"missionFeedback": { "rangeFeedback": "ATTACK_RANGE", "suggestionFeedback": "ATTACK_RANGE" },
 		"minRange": "1.9",
 		"range": "2.9+self.BONUS_RANGE",
-		"tileFilter": "floor"
+		"tileFilter": "floor",
+		"lineOfSight": "NONE"
 	}
 ],
 "outcomes": [
