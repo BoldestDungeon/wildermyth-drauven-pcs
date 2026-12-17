@@ -1,0 +1,25 @@
+{
+"id": "alarmingRattleAuraIsThreatenedAfterActivation",
+"info": { "dataVersion": 1, "sourceFile": "themeAbilities/alarmingRattleAuraIsThreatenedAfterActivation" },
+"type": "REGION",
+"targets": [],
+"outcomes": [
+	{
+		"class": "DoAll",
+		"target": "self",
+		"outcomes": [
+			{
+				"class": "MapRegion",
+				"region": {
+					"id": "alarmingRattleRegion",
+					"feedbackType": "THREATEN_SECONDARY",
+					"entryCostDangerousPathOtherFaction": 200,
+					"tileFilter": "floorOrScenery"
+				},
+				"aura": "2.9+BONUS_RANGE",
+				"associateWithFaction": true
+			}
+		]
+	}
+]
+}

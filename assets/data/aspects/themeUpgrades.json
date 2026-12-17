@@ -42,6 +42,14 @@
 },
 {
 	"modId": "wildermyth-drauven-pcs",
+	"id": "sharkyActionRefundThisTurnBy|ENTITY",
+  "parameters": [
+    { "replace": "ENTITY", "isEntity": true }
+  ],
+  "effects": [ "removeAtEndOfTurn" ]
+},
+{
+	"modId": "wildermyth-drauven-pcs",
 	"id": "theme_turtle_upgrade",
 	"boostType": "ABILITY_MISC",
 	"legacyAbilityChoice": true,
@@ -106,5 +114,11 @@
   "legacyAbilityChoice": true,
   "abilityRequiresOneAspectOf": [ "themePiece_rattlesnake_tailPassive2" ],
   "info": { "abilityDeckUsage": "upgrade", "abilityDeckIcon": "warningRattle" }
+},
+{
+	"modId":"wildermyth-drauven-pcs",
+	"id": "alarmingRattleAreaIsIntimidating",
+	"boostType": "ADVANTAGE",
+	"effects": [ "alarmingRattleAuraIsThreatenedAfterActivation", "removeAtStartOfTurn" ]
 }
 ]

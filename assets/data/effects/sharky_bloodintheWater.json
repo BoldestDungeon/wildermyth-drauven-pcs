@@ -14,8 +14,6 @@
 		"template": "SELF",
 		"promptTextKey": ".target.self.promptText",
 		"choose": "BY_SCORE",
-		"scoreFunction": "1+(2*hunterDeck_thornfang_upgrade)",
-		"scoreThreshold": "thornfangUses+1",
 		"injectedRole": "self",
 		"range": "1.5"
 	},
@@ -29,7 +27,7 @@
 		"onTile": "defender",
 		"aspects": [ "HOSTILE_TARGET", "alive" ],
 		"aspectValues": [
-			{ "relativeTo": "self" }
+			{ "id": "sharkyActionRefundThisTurnBy", "forbidden": true, "relativeTo": "self" }
 		],
 		"aspectsOneOf": [],
 		"range": "1.5",
@@ -41,6 +39,7 @@
 	}
 ],
 "outcomes": [
-	{ "class": "GrantActionPoints", "actionPoints": "1" }
+	{ "class": "GrantActionPoints", "actionPoints": "1" },
+	{ "class": "Aspects", "target": "foes", "addAspects": [{ "id": "sharkyActionRefundThisTurnBy", "value": 1, "inRelationTo": "self" }] }
 ]
 }

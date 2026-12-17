@@ -76,14 +76,8 @@
 		}
 	},
 	{
-		"class": "Test",
-		"value": "self.themeDeck_rattlesnakePassive1Upgrade",
-		"onFail": {
 			"class": "Aspects",
-			"consumeAspects": [
-				{ "id": "alarmingRattleActive", "value": "1" }
-			]
-		}
+			"addAspects": [ {"id": "alarmingRattleAreaIsIntimidating", "value": 1 } ]
 	}
 ]
 }

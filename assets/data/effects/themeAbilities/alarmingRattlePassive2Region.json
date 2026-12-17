@@ -12,7 +12,7 @@
 				"class": "MapRegion",
 				"region": {
 					"id": "alarmingRattleRegion",
-					"feedbackType": "THREATEN_SECONDARY",
+					"feedbackType": "FRIENDLY_EFFECT_SUGGESTION",
 					"tileFilter": "floorOrScenery",
 					"entryTriggerEffects": [ "alarmingRattleActivate" ]
 				},

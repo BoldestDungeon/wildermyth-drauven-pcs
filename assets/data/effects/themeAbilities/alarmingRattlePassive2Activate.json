@@ -26,6 +26,17 @@
 		"lineOfSight": "NONE"
 	},
 	{
+		"template": "ADJACENT_ENEMY",
+		"role": "coward",
+		"choose": "ANY",
+		"aspects": [ "alive", "ENEMY" ],
+		"aspectValues": [
+			{ "id": "inFearOf", "forbidden": true, "relativeTo": "self" }
+		],
+		"range": "5+self.BONUS_RANGE",
+		"lineOfSight": "NONE"
+	},
+	{
 		"role": "targetTile",
 		"template": "TILE",
 		"relativeTo": "target",
@@ -44,6 +55,7 @@
 	},
 	{
 		"class": "AttackRoll",
+		"target": "coward",
 		"audioOverride": {
 			"attackStartCue": "Characters/Morthagi/sliceDice",
 			"attackHitCue": "Characters/Morthagi/sliceDice",
@@ -52,7 +64,7 @@
 		},
 		"defenderAnimationOverride": "",
 		"defenseRollTags": [ "melee" ],
-		"attackStrength": "(400 + actionRoll(self.STUNT_CHANCE/3))*self.themeDeck_rattlesnakeUpgrade",
+		"attackStrength": "(40 + actionRoll(self.STUNT_CHANCE/3))*self.themeDeck_rattlesnakePassive2Upgrade",
 		"applyCover": true,
 		"onHit": {
 			"class": "DoAll",
@@ -65,15 +77,28 @@
 					]
 				}
 			]
-		}
-	},
-	{
-		"class": "Test",
-		"value": "self.themeDeck_rattlesnakeUpgrade",
-		"onFail": {
-			"class": "Aspects",
-			"consumeAspects": [
-				{ "id": "alarmingRattleActive", "value": "1" }
+		},
+		"always": {
+			"class": "DoAll",
+			"outcomes": [
+				{
+					"class": "Aspects",
+					"target": "self",
+					"addAspects": [ { "id": "alarmingRattleAreaIsIntimidating", "value": 1 } ],
+					"removeAspects": [ "alarmingRattlePassive2Active" ]
+				},
+				{
+					"class": "TEST",
+					"value": "themeDeck_rattlesnakePassive2Upgrade",
+					"threshold": 1,
+					"onPass": {
+						"class": "Aspects",
+						"target": "target",
+						"addAspects": [
+							{ "id": "inFearOf", "value": "1", "inRelationTo": "self" }
+						]
+					}
+				}
 			]
 		}
 	}
