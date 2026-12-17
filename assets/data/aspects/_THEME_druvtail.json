@@ -7,7 +7,11 @@
 	"importance": 1,
 	"invalidatesSkin": true,
 	"skinLayers": [
-		{ "name": "tailDrauven", "depth": 101, "ifNoOwnerAspect": "themeSkin_druvtail*" }
+		{
+			"name": "tailDruvtail",
+			"depth": 101,
+			"ifNoOwnerAspect": "themeSkin_druvtail*"
+		}
 	]
 },
 {

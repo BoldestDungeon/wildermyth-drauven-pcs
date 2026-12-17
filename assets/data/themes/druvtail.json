@@ -11,7 +11,11 @@
 		"blurb": "<self> bought a tail that somedrauv else had traded in.",
 		"slots": [ "tail" ],
 		"layers": [
-			{ "name": "tailDrauven", "depth": 101, "ifNoOwnerAspect": "themeSkin_druvtail*" }
+			{
+				"name": "tailDruvtail",
+				"depth": 101,
+				"ifNoOwnerAspect": "themeSkin_druvtail*"
+			}
 		],
 		"effects": []
 	}

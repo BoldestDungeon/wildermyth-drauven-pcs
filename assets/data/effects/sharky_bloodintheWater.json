@@ -14,32 +14,32 @@
 		"template": "SELF",
 		"promptTextKey": ".target.self.promptText",
 		"choose": "BY_SCORE",
-		"injectedRole": "self",
 		"range": "1.5"
 	},
 	{
 		"role": "foes",
 		"template": "ADJACENT_ENEMY",
-		"choose": "ANY",
+		"choose": "BY_SCORE",
+		"scoreFunction": "INJURY",
+		"scoreThreshold": "1",
 		"missionFeedback": null,
-		"line": [ "self" ],
-		"manifold": { "from": "self", "to": "foes" },
-		"onTile": "defender",
 		"aspects": [ "HOSTILE_TARGET", "alive" ],
 		"aspectValues": [
 			{ "id": "sharkyActionRefundThisTurnBy", "forbidden": true, "relativeTo": "self" }
 		],
 		"aspectsOneOf": [],
 		"range": "1.5",
-		"abilityHasTag": "melee",
-		"adjacentTo": "hero",
-		"test": "LESS_THAN_OR_EQUAL_TO",
-		"a": "(HEALTH+TEMP_HP)-INJURY",
-		"b": "HEALTH-INJURY"
+		"abilityHasTag": "melee"
 	}
 ],
 "outcomes": [
 	{ "class": "GrantActionPoints", "actionPoints": "1" },
-	{ "class": "Aspects", "target": "foes", "addAspects": [{ "id": "sharkyActionRefundThisTurnBy", "value": 1, "inRelationTo": "self" }] }
+	{
+		"class": "Aspects",
+		"target": "foes",
+		"addAspects": [
+			{ "id": "sharkyActionRefundThisTurnBy", "value": "1", "inRelationTo": "self" }
+		]
+	}
 ]
 }
